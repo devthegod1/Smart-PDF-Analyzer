@@ -1,0 +1,16 @@
+langchain
+langchain-community
+langchain-core
+langchain-mistralai
+mistralai
+chromadb
+pypdf
+docx2txt
+python-docx
+numba>=0.60.0
+unstructured
+python-dotenv
+streamlit
+pydantic
+tqdm
+langchain-chroma
